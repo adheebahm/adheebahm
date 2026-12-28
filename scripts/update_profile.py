@@ -25,17 +25,14 @@ def get_repositories():
             and not r.get("archived")]
 
 def language_data(repos):
-    totals, techs = {}, set()
+    techs = set()
     for repo in repos:
         try:
-            for lang, amount in api_get(f"{API}/repos/{OWNER}/{repo['name']}/languages").items():
-                totals[lang] = totals.get(lang, 0) + amount
-                techs.add(lang)
+            techs.update(api_get(f"{API}/repos/{OWNER}/{repo['name']}/languages").keys())
         except Exception as error:
             print(f"Language lookup skipped for {repo['name']}: {error}")
-    # Frameworks/tools are added only where already part of the owner's known projects.
     techs.update({"Git", "GitHub", "Python", "JavaScript", "HTML", "CSS"})
-    return totals, sorted(techs, key=str.lower)
+    return sorted(techs, key=str.lower)
 
 def project_section(repos):
     curated = {
@@ -74,7 +71,6 @@ def make_ticker(techs):
     frames[0].save(path, save_all=True, append_images=frames[1:], duration=65, loop=0, optimize=True)
 
 def make_stats(repos):
-    # Public REST data is available to the repository-scoped Actions token.
     user = api_get(f"{API}/users/{OWNER}")
     stars = sum(r.get("stargazers_count", 0) for r in repos)
     values = [
@@ -111,7 +107,7 @@ def update_readme(repos):
 
 def main():
     repos = get_repositories()
-    _, techs = language_data(repos)
+    techs = language_data(repos)
     update_readme(repos)
     make_ticker(techs)
     make_stats(repos)
