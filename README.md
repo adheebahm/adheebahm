@@ -1,41 +1,65 @@
-<h1 align="center">Adheeb Ahamed</h1>
-<h3 align="center">Creative Developer</h3>
+<!--
+  ADHEEB AHAMED — GitHub Profile README
+  Dynamic project list and generated visual assets are refreshed by GitHub Actions.
+-->
 
 <p align="center">
-  <img src="https://github.com/adheebahm.png?size=200" width="160" alt="Adheeb Ahamed">
+  <img src="assets/hero.svg" alt="Adheeb Ahamed — Creative Developer" width="100%" />
 </p>
 
-[GitHub](https://github.com/adheebahm) · [Portfolio](https://adheebsportfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/adheeb-ahamed-373b3b414)
+<p align="center">
+  <img src="assets/tech-ticker.gif" alt="Technologies used across my public projects" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/adheebahm">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://adheebsportfolio.vercel.app">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/adheeb-ahamed-373b3b414">LinkedIn</a>
+</p>
 
 ## (01) Selected work
 
-**01**&nbsp;&nbsp;**[StudyPal](https://github.com/adheebahm/StudyPal)**<br>
-<img src="https://img.shields.io/github/languages/top/adheebahm/StudyPal?style=flat-square" alt="Top language">
+<!-- PROJECTS:START -->
 
-**02**&nbsp;&nbsp;**[adheebahm](https://github.com/adheebahm/adheebahm)**<br>
-<img src="https://img.shields.io/github/languages/top/adheebahm/adheebahm?style=flat-square" alt="Top language">
+_Project list is generated automatically from my public repositories._
 
-**03**&nbsp;&nbsp;**[Abrazo](https://github.com/adheebahm/Abrazo)**<br>
-<img src="https://img.shields.io/github/languages/top/adheebahm/Abrazo?style=flat-square" alt="Top language">
-
-**04**&nbsp;&nbsp;**[New-folder](https://github.com/adheebahm/New-folder)**<br>
-<img src="https://img.shields.io/github/languages/top/adheebahm/New-folder?style=flat-square" alt="Top language">
-
-**05**&nbsp;&nbsp;**[UNO-Bot](https://github.com/adheebahm/UNO-Bot)**<br>
-<img src="https://img.shields.io/github/languages/top/adheebahm/UNO-Bot?style=flat-square" alt="Top language">
+<!-- PROJECTS:END -->
 
 ## (02) Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,py,ts,html,css,bash,docker" alt="JavaScript, Python, TypeScript, HTML, CSS, Bash, Docker">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6" />
+  <img alt="React" src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-111111?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-111111?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" />
+  <img alt="Canva" src="https://img.shields.io/badge/Canva-111111?style=for-the-badge&logo=canva&logoColor=00C4CC" />
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-111111?style=for-the-badge&logo=figma&logoColor=F24E1E" />
 </p>
 
 ## (03) By the numbers
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=adheebahm&theme=dark" alt="GitHub contributions and streaks">
+  <img src="assets/stats.png" alt="Automatically refreshed GitHub account statistics" width="100%" />
 </p>
 
 ## (04) Say hi
 
-[GitHub](https://github.com/adheebahm) · [LinkedIn](https://linkedin.com/in/adheeb-ahamed-373b3b414) · [Instagram](https://www.instagram.com/adheeb.ahm)
+<p align="center">
+  <a href="https://github.com/adheebahm">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/adheeb-ahamed-373b3b414">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/adheeb.ahm">Instagram</a>
+</p>
+
+---
+
+<p align="center"><sub>Creative Developer · Computer Science & Technology Undergraduate · AI Enthusiast</sub></p>
