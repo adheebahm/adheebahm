@@ -23,7 +23,11 @@
 
 <!-- PROJECTS:START -->
 
-_Project list is generated automatically from my public repositories._
+**01**&nbsp;&nbsp;[StudyPal](https://github.com/adheebahm/StudyPal) · [Live site](https://study-pal-sooty.vercel.app)<br><sub>A student productivity app designed to make study planning clearer. · JavaScript</sub>
+
+**02**&nbsp;&nbsp;[Abrazo](https://github.com/adheebahm/Abrazo) · [Live site](https://abrazo-ten.vercel.app)<br><sub>An Interactive Business website for Abrazo Restaurant · TypeScript</sub>
+
+**03**&nbsp;&nbsp;[UNO-Bot](https://github.com/adheebahm/UNO-Bot)<br><sub>A Python Telegram bot project built around the classic UNO card game. · Python</sub>
 
 <!-- PROJECTS:END -->
 
