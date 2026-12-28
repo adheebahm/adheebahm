@@ -1,44 +1,41 @@
-<p align="center">
-  <img src="./assets/hero.svg" alt="Adheeb Ahamed — GitHub Profile Banner" width="100%" />
-</p>
+<a href="https://github.com/adheebahm"><img src="https://www.gitskins.com/api/section/creative-hero?username=adheebahm&amp;pal=lime&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211980155%3Fu%3Dac225734893dd11489069aaa3cdbca67aed43ba2%26v%3D4" width="100%" alt="Hi, I'm Adheeb Ahamed" /></a>
 
-[GitHub](https://github.com/adheebahm)
+<p><a href="https://github.com/adheebahm">GitHub</a></p>
 
-> Aspiring developer and designer pursuing a degree in Computer Science & Technology, with skills in web development, app development and graphic design.
+## (01) About
 
-## (01) Selected work
+Aspiring developer and designer pursuing a degree in Computer Science &amp; Technology, with skills in web development, app development and graphic design
 
-**01** [adheebahm](https://github.com/adheebahm/adheebahm)
-  <sub>Python</sub>
+## (02) Selected work
 
-**02** [StudyPal](https://github.com/adheebahm/StudyPal)
-  <sub>JavaScript</sub>
+**01** &nbsp; **[StudyPal](https://github.com/adheebahm/StudyPal)**<br><sub>JavaScript</sub>
 
-**03** [Abrazo](https://github.com/adheebahm/Abrazo) — An Interactive Business website for Abrazo Restaurant
-  <sub>TypeScript</sub>
+**02** &nbsp; **[adheebahm](https://github.com/adheebahm/adheebahm)**<br><sub>Python</sub>
 
-**04** [UNO-Bot](https://github.com/adheebahm/UNO-Bot)
-  <sub>Python</sub>
+**03** &nbsp; **[Abrazo](https://github.com/adheebahm/Abrazo)** — An Interactive Business website for Abrazo Restaurant<br><sub>TypeScript</sub>
 
-## (02) Toolbox
+**04** &nbsp; **[UNO-Bot](https://github.com/adheebahm/UNO-Bot)**<br><sub>Python</sub>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,py,ts,html,css,bash,nextjs,docker" alt="Tech Stack" />
-</p>
+## (03) Toolbox
 
-## (03) By the numbers
+<p><img src="https://skillicons.dev/icons?i=javascript,python,typescript,html,css,bash,docker&theme=dark" alt="JavaScript, Python, TypeScript, HTML, CSS, Shell, Dockerfile" /></p>
 
-| Contributions (last year) | Current streak | Longest streak | Stars | Repositories |
-| :---: | :---: | :---: | :---: | :---: |
-| — | — | — | 0 | 4 |
+## (04) By the numbers
 
-<sub>Top languages</sub>  
-**JavaScript** 64% · **Python** 18% · **TypeScript** 13% · **HTML** 2% · **CSS** 2%
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">41</td><td align="right">0 days</td><td align="right">1 day</td><td align="right">0</td><td align="right">4</td></tr>
+</tbody>
+</table>
 
-## (04) Say hi
+<sub>Top languages</sub><br />
+<b>JavaScript</b> 64% &nbsp;·&nbsp; <b>Python</b> 18% &nbsp;·&nbsp; <b>TypeScript</b> 13% &nbsp;·&nbsp; <b>HTML</b> 2% &nbsp;·&nbsp; <b>CSS</b> 2%
 
-[GitHub](https://github.com/adheebahm)
+## (05) Say hi
+
+<a href="https://github.com/adheebahm">GitHub</a>
 
 ---
 
-<sub>Creative Developer · Auto-updated via GitHub Actions</sub>
+<sub>Creative Developer · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=adheebahm">GitSkins</a></sub>
