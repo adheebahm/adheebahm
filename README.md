@@ -34,8 +34,8 @@ Aspiring developer and designer pursuing a degree in Computer Science &amp; Tech
 
 ## (05) Say hi
 
-<a href="https://github.com/adheebahm">GitHub</a>
+<a href="www.linkedin.com/in/adheeb-ahamed-373b3b414">LinkedIn</a> · <a href="https://www.instagram.com/adheeb.ahm">Instagram</a> · <a href="https://facebook.com/adheeb.ahamed.2025">Facebook</a>
 
 ---
 
-<sub>Creative Developer · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=adheebahm">GitSkins</a></sub>
+<sub>Creative Developer
