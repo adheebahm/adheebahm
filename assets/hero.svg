@@ -23,7 +23,7 @@
 <text x="50" y="407" fill="none" stroke="#f5f5f1" stroke-width="2" font-family="Arial,sans-serif" font-size="43" font-weight="900" letter-spacing="1">DEVELOPER</text>
 <g clip-path="url(#portrait)">
   <rect x="620" y="34" width="545" height="362" fill="#151719"/>
-  <image href="https://github.com/adheebahm.png?size=1000" x="620" y="34" width="545" height="362" preserveAspectRatio="xMidYMid slice" filter="url(#noir)"/>
+  <image href="https://avatars.githubusercontent.com/u/211980155?v=4" x="620" y="34" width="545" height="362" preserveAspectRatio="xMidYMid slice" filter="url(#noir)"/>
   <rect x="620" y="34" width="545" height="362" fill="url(#fade)"/>
   <rect x="620" y="34" width="545" height="362" fill="url(#shade)"/>
   <path d="M620 34H1165V396H620Z" fill="none" stroke="#ffffff" stroke-opacity=".25"/>
