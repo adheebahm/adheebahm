@@ -58,9 +58,10 @@ def make_ticker(techs):
     font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 22)
     measure = ImageDraw.Draw(Image.new("RGB", (1, 1)))
     period = int(measure.textlength(text, font=font)) + 32
+    frame_count = 144
     frames = []
-    for i in range(72):
-        x = int(-period + i * period / 72)
+    for i in range(frame_count):
+        x = int(-period + i * period / frame_count)
         frame = Image.new("RGB", (width, height), "#D7FF35")
         draw = ImageDraw.Draw(frame)
         for start in (x, x + period, x + 2 * period):
@@ -68,7 +69,7 @@ def make_ticker(techs):
         frames.append(frame)
     path = ROOT / "assets" / "tech-ticker.gif"
     path.parent.mkdir(parents=True, exist_ok=True)
-    frames[0].save(path, save_all=True, append_images=frames[1:], duration=65, loop=0, optimize=True)
+    frames[0].save(path, save_all=True, append_images=frames[1:], duration=85, loop=0, optimize=True)
 
 def make_stats(repos):
     user = api_get(f"{API}/users/{OWNER}")
